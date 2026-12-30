@@ -300,11 +300,13 @@
 
    ;; Mode Line
    `(mode-line ((t ,(list :background gruber-darker-bg+1
-                          :foreground gruber-darker-white))))
+                          :foreground gruber-darker-white
+                          :box '(:line-width 2 :style released-button)))))
    `(mode-line-buffer-id ((t ,(list :background gruber-darker-bg+1
                                     :foreground gruber-darker-white))))
    `(mode-line-inactive ((t ,(list :background gruber-darker-bg+1
-                                   :foreground gruber-darker-quartz))))
+                                   :foreground gruber-darker-quartz
+                                   :box '(:line-width 2 :style released-button)))))
 
    ;; Neo Dir
    `(neo-dir-link-face ((t (:foreground ,gruber-darker-niagara))))
